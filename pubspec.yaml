@@ -1,0 +1,40 @@
+name: dompetKu
+description: Pencatat Keuangan Personal - Neo-Brutalism Style
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  shared_preferences: ^2.2.3
+  path_provider: ^2.1.1
+  path: ^1.8.3
+  provider: ^6.1.1
+  intl: ^0.19.0
+  google_fonts: ^6.1.0
+  uuid: ^4.2.1
+  share_plus: ^7.2.1
+  google_generative_ai: ^0.4.6
+  image_picker: ^1.1.2
+  speech_to_text: ^7.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  flutter_launcher_icons: "^0.13.1"
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
