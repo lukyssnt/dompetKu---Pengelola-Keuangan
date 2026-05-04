@@ -19,8 +19,6 @@
 
 ![Preview Aplikasi](docs/preview.png)
 
-*(Penting: Ganti file gambar di atas dengan desain `preview.png` milikmu, letakkan di folder `docs/`)*
-
 ---
 
 ## 🛠️ Teknologi yang Digunakan
